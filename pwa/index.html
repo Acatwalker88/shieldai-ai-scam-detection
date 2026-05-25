@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07111f" />
+  <title>ShieldAI Scam Protection</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero card">
+      <div class="badge">AI Scam Protection</div>
+      <h1>ShieldAI</h1>
+      <p class="sub">Think Before You Trust.</p>
+      <p class="desc">Analyze scam messages, detect pressure tactics, and get clear safety guidance before you act.</p>
+      <div class="actions">
+        <button onclick="scrollToAnalyzer()">Analyze Message</button>
+        <button class="ghost" onclick="runDemoCall()">Simulate Call</button>
+      </div>
+    </section>
+
+    <section class="card status-card">
+      <div>
+        <p class="label">Live Protection</p>
+        <h2 id="riskTitle">Ready</h2>
+        <p id="riskText">Paste a suspicious SMS or run the phone scam simulation.</p>
+      </div>
+      <div class="meter" id="meter">0%</div>
+    </section>
+
+    <section class="card" id="analyzer">
+      <p class="label">SMS / WhatsApp Analyzer</p>
+      <textarea id="messageInput" placeholder="Paste a suspicious message here...">Your bank account is locked. Verify immediately to avoid suspension: http://secure-bank-login.example</textarea>
+      <button class="full" onclick="analyzeMessage()">Scan Message</button>
+      <div id="result" class="result hidden"></div>
+    </section>
+
+    <section class="card">
+      <p class="label">Voice Scam Simulation</p>
+      <div class="transcript" id="transcript">Press “Simulate Call” to see how ShieldAI detects a fake banking call.</div>
+    </section>
+
+    <section class="card small">
+      <p class="label">Safety Rule</p>
+      <p>Never share verification codes, passwords, PINs, or banking details during a pressured call or message.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

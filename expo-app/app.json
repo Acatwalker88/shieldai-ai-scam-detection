@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "ShieldAI",
+    "slug": "shieldai-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#07111f"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {"supportsTablet": true, "bundleIdentifier": "com.hoa.shieldai"},
+    "android": {"adaptiveIcon": {"foregroundImage": "./assets/icon.png", "backgroundColor": "#07111f"}, "package": "com.hoa.shieldai"},
+    "web": {"favicon": "./assets/icon.png"}
+  }
+}

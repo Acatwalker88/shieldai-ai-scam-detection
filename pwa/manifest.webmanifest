@@ -1,0 +1,14 @@
+{
+  "name": "ShieldAI Scam Protection",
+  "short_name": "ShieldAI",
+  "description": "AI-powered scam detection assistant for mobile users.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "orientation": "portrait",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
